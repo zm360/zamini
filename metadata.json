@@ -1,0 +1,7 @@
+{
+  "name": "ZAMINI Photo Restoration & Colorizer",
+  "description": "Chuyên nghiệp hóa việc phục hồi ảnh cũ, sửa chữa ảnh hư hỏng và tô màu ảnh trắng đen bằng công nghệ AI tiên tiến.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
